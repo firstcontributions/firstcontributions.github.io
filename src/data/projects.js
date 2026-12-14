@@ -1458,4 +1458,12 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "BharatBox",
+    imageSrc: "https://raw.githubusercontent.com/itspsr/bharatbox/main/docs/icon.svg",
+    projectLink: "https://github.com/itspsr/bharatbox",
+    description: "Self-host files, photos, notes and spreadsheets on your own hardware.",
+    loadIssues: true,
+    tags: ["TypeScript", "Flutter", "Dart", "Self-hosting", "Good First Issue"],
+  },
 ];
