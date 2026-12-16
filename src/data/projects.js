@@ -1458,4 +1458,14 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "Blorple",
+    imageSrc:
+      "https://raw.githubusercontent.com/blorpleapp/blorple/main/assets/branding/blorple-logo.png",
+    projectLink: "https://github.com/blorpleapp/blorple",
+    description:
+      "Free, open-source AI chat app for Android that runs language models on the phone or talks to your own Ollama or OpenAI-compatible server.",
+    loadIssues: true,
+    tags: ["Flutter", "Dart", "Android", "AI", "Privacy"],
+  },
 ];
