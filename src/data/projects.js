@@ -749,6 +749,16 @@ export const projectList = [
     tags: ["C++", "Python", "Cryptocurrency", "Blockchain", "Peer-to-peer"],
   },
   {
+    name: "Blackcoin Core (Quantum Quasar)",
+    imageSrc:
+      "https://raw.githubusercontent.com/Blackcoin-Dev/Blackcoin/a87f7bf139c5e6d7b35d85ada45f94c6b5b0d338/share/pixmaps/blackcoin128.png",
+    projectLink: "https://github.com/Blackcoin-Dev/Blackcoin/contribute",
+    description:
+      "Test how a Python script handles bad input or compare generated files on Windows. Both tasks run without a wallet or a node.",
+    loadIssues: true,
+    tags: ["Python", "C++", "Testing", "Blockchain"],
+  },
+  {
     name: "Tensorflow",
     imageSrc: "https://avatars.githubusercontent.com/u/15658638?s=200&v=4",
     projectLink: "https://github.com/tensorflow/tensorflow/contribute",
