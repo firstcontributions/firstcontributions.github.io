@@ -6,8 +6,25 @@ import { projectList } from '../data/projects.js';
 const allTags = [...new Set(projectList.flatMap(project => project.tags || []))].sort();
 ---
 
+
 <div id="container">
   <div class="inputContainer">
+    <svg
+      class="input-icon"
+      xmlns="http://www.w3.org/2000/svg"
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      aria-hidden="true"
+    >
+      <circle cx="11" cy="11" r="8"/>
+      <path d="m21 21-4.35-4.35"/>
+    </svg>
+
     <input
       id="search"
       type="text"
@@ -16,8 +33,26 @@ const allTags = [...new Set(projectList.flatMap(project => project.tags || []))]
       aria-label="Search"
     />
   </div>
+
   <div id="tag-selector-container" class="inputContainer">
-    <select id="tag-selector" aria-labelledby="tag-selector-container">
+    <svg
+      class="input-icon"
+      xmlns="http://www.w3.org/2000/svg"
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      aria-hidden="true"
+    >
+      <path d="M4 7h16"/>
+      <path d="M7 12h10"/>
+      <path d="M10 17h4"/>
+    </svg>
+
+    <select id="tag-selector" aria-label="Filter by tags">
       <option value="">Filter by tags</option>
       {allTags.map(tag => (
         <option value={tag.toLowerCase()}>{tag}</option>
@@ -25,6 +60,7 @@ const allTags = [...new Set(projectList.flatMap(project => project.tags || []))]
     </select>
   </div>
 </div>
+
 
 <section id="project-list" class="containerLayout">
   {projectList.map((item) => (
@@ -120,22 +156,32 @@ const allTags = [...new Set(projectList.flatMap(project => project.tags || []))]
 
 <style>
   #container {
-    display: flex;
-    gap: 4rem;
-    margin: 2rem 0 3rem 0;
-    padding: 1.5rem;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 2rem 0 3rem 0;
+  padding: 1.5rem;
+}
 
   .inputContainer {
-    flex: 1;
-    min-width: 250px;
-  }
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+  .input-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.6);
+  pointer-events: none;
+  z-index: 1;
+}
 
   #search {
     width: 100%;
-    padding: 1rem 1.25rem;
+    box-sizing:border-box;
+    padding: 1rem 1.25rem 1rem 3rem;
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 10px;
     background: rgba(255, 255, 255, 0.1);
@@ -157,7 +203,8 @@ const allTags = [...new Set(projectList.flatMap(project => project.tags || []))]
 
   #tag-selector {
     width: 100%;
-    padding: 1rem 1.25rem;
+    padding: 1rem 1.25rem 1rem 3rem;
+    box-sizing:border-box;
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 10px;
     background: rgba(255, 255, 255, 0.1);
@@ -188,19 +235,20 @@ const allTags = [...new Set(projectList.flatMap(project => project.tags || []))]
 
   @media (max-width: 768px) {
     #container {
-      flex-direction: column;
-      gap: 1rem;
-      padding: 1rem;
-      margin: 1rem 0 2rem 0;
-    }
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  margin: 1rem 0 2rem 0;
+}
     
     .inputContainer {
       min-width: unset;
     }
     
     #search, #tag-selector {
-      padding: 0.875rem 1rem;
+      padding: 0.875rem 1rem 0.875rem 3rem ;
       font-size: 0.95rem;
+      box-sizing :border-box;
     }
     
     .containerLayout {
