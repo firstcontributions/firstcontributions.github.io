@@ -1458,4 +1458,12 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "CivilCalc India",
+    imageSrc: "https://avatars.githubusercontent.com/u/371047050?s=200&v=4",
+    projectLink: "https://github.com/homeauraconstruction/civilcalc-india/contribute",
+    description:
+      "Offline construction estimates in Indian rupees. Check a calculation by hand, review Hindi terms or help support Devanagari numerals.",
+    tags: ["TypeScript", "React", "Civil Engineering", "Localization"],
+  },
 ];
