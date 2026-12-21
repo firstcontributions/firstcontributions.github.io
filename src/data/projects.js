@@ -1458,4 +1458,12 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "Free Model Aggregator",
+    imageSrc: "https://avatars.githubusercontent.com/u/106542645?s=200&v=4",
+    projectLink: "https://github.com/AryanPatelx/free-model-aggregator",
+    description: "Convert chat requests offline across OpenAI, Anthropic and Gemini formats with Node.js.",
+    loadIssues: true,
+    tags: ["TypeScript", "Node.js", "CLI", "Good First Issue"],
+  },
 ];
