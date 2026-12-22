@@ -227,6 +227,14 @@ export const projectList = [
     tags: ["Python", "Data Science", "Data Analysis"],
   },
   {
+    name: "PDF2Study",
+    imageSrc: "https://raw.githubusercontent.com/uhfra/PDF2Study/main/docs/pdf2study.svg",
+    projectLink: "https://github.com/uhfra/PDF2Study",
+    description: "Turn PDFs into editable flashcards and quizzes offline in your browser. Check each answer against its source page.",
+    loadIssues: true,
+    tags: ["JavaScript", "Education", "Accessibility"],
+  },
+  {
     name: "Pug",
     imageSrc:
       "https://cdn.rawgit.com/pugjs/pug-logo/eec436cee8fd9d1726d7839cbe99d1f694692c0c/SVG/pug-final-logo-_-colour-128.svg",
