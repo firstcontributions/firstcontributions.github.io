@@ -1458,4 +1458,13 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "Locale Check",
+    imageSrc: "https://avatars.githubusercontent.com/u/79569887?s=200&v=4",
+    projectLink: "https://github.com/volkan-creator/locale-check",
+    description:
+      "Catch missing keys, blank text and broken placeholders in JSON translations.",
+    loadIssues: true,
+    tags: ["Python", "Localization", "JSON", "CLI", "Good First Issue"],
+  },
 ];
