@@ -1458,4 +1458,12 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "ViLok",
+    imageSrc: "https://raw.githubusercontent.com/sazid63/ViLok/main/website/assets/logo.svg",
+    projectLink: "https://github.com/sazid63/ViLok",
+    description: "An early preview of a lightweight, security-first programming language with English-like syntax, a Rust interpreter, and a checker that runs before program execution. Beginner tasks include writing examples and testing clean builds on macOS or Linux.",
+    loadIssues: true,
+    tags: ["Rust", "Programming Language", "CLI", "Good First Issue"],
+  },
 ];
