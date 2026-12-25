@@ -1462,7 +1462,7 @@ export const projectList = [
     name: "ViLok",
     imageSrc: "https://raw.githubusercontent.com/sazid63/ViLok/main/website/assets/logo.svg",
     projectLink: "https://github.com/sazid63/ViLok",
-    description: "An early preview of a small programming language with English-like syntax, a Rust interpreter, and a checker that runs before program execution. Beginner tasks include writing examples and testing clean builds on macOS or Linux.",
+    description: "An early preview of a lightweight, security-first programming language with English-like syntax, a Rust interpreter, and a checker that runs before program execution. Beginner tasks include writing examples and testing clean builds on macOS or Linux.",
     loadIssues: true,
     tags: ["Rust", "Programming Language", "CLI", "Good First Issue"],
   },
