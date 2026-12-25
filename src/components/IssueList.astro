@@ -58,7 +58,10 @@ async function fetchIssues(owner: string, repo: string) {
         continue; // Try next combination
       }
       
-      const issues = await response.json();
+      // GitHub's issues endpoint also returns pull requests. Filter before
+      // deciding whether this label query has enough results to stop.
+      const items = await response.json();
+      const issues = items.filter((item: { pull_request?: unknown }) => !item.pull_request);
       
       allIssues = [...allIssues, ...issues];
       
