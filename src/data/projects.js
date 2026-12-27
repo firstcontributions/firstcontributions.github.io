@@ -1452,6 +1452,13 @@ export const projectList = [
     tags: ["Go", "Infrastructure as Code", "DevOps", "Cloud"],
   },
   {
+    name: "pehla contribution",
+    imageSrc: "https://avatars.githubusercontent.com/u/1?s=200&v=4",
+    projectLink: "https://github.com/Biraj682/jee-daily-revision-tracker",
+    description: "my first contribution for demo.",
+    tags: ["JavaScript", "Latex", "Beginner"],
+  },
+  {
     name: "Ansible",
     imageSrc: "https://avatars.githubusercontent.com/u/1507452?s=200&v=4",
     projectLink: "https://github.com/ansible/ansible",
