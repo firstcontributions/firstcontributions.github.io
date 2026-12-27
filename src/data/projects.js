@@ -1458,4 +1458,12 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "WinHarbor",
+    imageSrc: "https://raw.githubusercontent.com/AtsukiMC/WinHarbor/main/website/assets/icon.svg",
+    projectLink: "https://github.com/AtsukiMC/WinHarbor",
+    description: "Open and edit Linux files in Windows apps using Wine.",
+    loadIssues: true,
+    tags: ["Python", "GTK", "Linux", "Wine"],
+  },
 ];
