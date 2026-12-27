@@ -3,7 +3,15 @@ import ProjectCard from './ProjectCard.astro';
 import { projectList } from '../data/projects.js';
 
 // Get all unique tags for filtering
-const allTags = [...new Set(projectList.flatMap(project => project.tags || []))].sort();
+const tagByLowercase = new Map();
+for (const tag of projectList.flatMap(project => project.tags || [])) {
+  if (!tagByLowercase.has(tag.toLowerCase())) {
+    tagByLowercase.set(tag.toLowerCase(), tag);
+  }
+}
+const allTags = [...tagByLowercase.values()].sort((a, b) =>
+  a.localeCompare(b)
+);
 ---
 
 <div id="container">
