@@ -1458,4 +1458,13 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "Prism",
+    imageSrc: "https://thamaraiselvans2005.github.io/prism/icons/prism-192.png",
+    projectLink: "https://github.com/ThamaraiselvanS2005/prism",
+    description:
+      "Test translated buttons at larger text sizes and catch missing values in JSON translations.",
+    loadIssues: true,
+    tags: ["JavaScript", "Node.js", "Accessibility", "Playwright", "Good First Issue"],
+  },
 ];
