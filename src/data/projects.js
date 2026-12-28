@@ -1458,4 +1458,12 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "Zelo",
+    imageSrc: "https://raw.githubusercontent.com/JinPen-G/Zelo/main/packages/platform-admin/public/brand/zelo-logo-black.svg",
+    projectLink: "https://github.com/JinPen-G/Zelo",
+    description: "MIT-licensed NestJS/React SaaS foundation with scoped documentation tasks and a Tickets example.",
+    loadIssues: true,
+    tags: ["TypeScript", "NestJS", "React", "Documentation", "Good First Issue"],
+  },
 ];
