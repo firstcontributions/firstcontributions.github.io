@@ -1,5 +1,5 @@
 {
-  "name": "firstcontributions webapp",
+  "name": "firstcontributions-webapp",
   "type": "module",
   "version": "0.0.1",
   "scripts": {
@@ -9,6 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.15.9"
+    "astro": "^5.15.9",
+    "yarn": "^1.22.22"
   }
 }
