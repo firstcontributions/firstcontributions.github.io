@@ -1458,4 +1458,12 @@ export const projectList = [
     description: "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy.",
     tags: ["Python", "Automation", "Configuration Management"],
   },
+  {
+    name: "DocRescue",
+    imageSrc: "https://avatars.githubusercontent.com/u/342880865?v=4",
+    projectLink: "https://github.com/kardoonIN/DocRescue",
+    description: "Recover text from damaged documents and slides in your browser.",
+    loadIssues: true,
+    tags: ["JavaScript", "HTML", "CSS", "Good First Issue"],
+  },
 ];
