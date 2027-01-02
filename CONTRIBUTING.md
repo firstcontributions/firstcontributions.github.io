@@ -21,24 +21,33 @@ git clone https://github.com/<github_username>/firstcontributions.github.io.git
 where `<github_username>` is your GitHub username.
 Here you're copying the contents of your firstcontributions.github.io repository on GitHub to your computer.
 
-## Running The Project
-You should have [yarn](https://yarnpkg.com/en/docs/install) and [node](https://nodejs.org/en/download/) to run the project locally.
+## Running the Project
+
+You should have [Node.js](https://nodejs.org/en/download/) and npm installed to run the project locally. You can also use [pnpm](https://pnpm.io/installation).
 
 Change to the repository directory on your computer (if you are not already there):
-```
+
+```bash
 cd firstcontributions.github.io
 ```
 
-Then install the required Dependencies using:
-```
- yarn install
+Install the required dependencies using npm:
+
+```bash
+npm install
 ```
 
-*If you run into a dependencies issue, try removing `node_modules`.*
+Then start the development server:
 
-After installation, run:
+```bash
+npm run dev
 ```
-yarn start
+
+Alternatively, if you use pnpm, run:
+
+```bash
+pnpm install
+pnpm dev
 ```
-Now you can open your cloned project at ` http://localhost:3000/
-`
+
+Open the local URL displayed in your terminal to view the website.
